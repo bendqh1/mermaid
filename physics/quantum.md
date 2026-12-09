@@ -25,8 +25,6 @@ A regular computer can perform classical calculations that simulate a quantum co
 
 A regular computer can perform this, but very slowly, mainly due to architectural limitations (and less due to limitations related to the material from which it is made).
 
-mermaid
-
 ```mermaid
 flowchart TD
     A[Factoring a large number into prime factors]
